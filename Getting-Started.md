@@ -12,7 +12,7 @@ Paradox is a library to execute SQL query on NoSQL key-value datastore.
 ```
  $ git clone https://github.com/ppoddar/paradox.git
  $ cd paradox
- $ mvn clean install
+ $ mvn clean install -DskipTests
+ $ java -jar distribution/target/oracle-paradox.jar
 ``` 
-
 
